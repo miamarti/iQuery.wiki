@@ -1,4 +1,5 @@
 [API Documentation](https://github.com/clever--code/iQuery/wiki/API-Documentation)
+
 <br/>
 > What is jQuery?
 
