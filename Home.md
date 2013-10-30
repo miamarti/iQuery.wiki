@@ -5,7 +5,14 @@
 
 iQuery is a JavaScript library fast, small and rich in resources, based on jQuery, however using the native capabilities of the browser. He does things like HTML document transverse and manipulation, event handling and Ajax much simpler with a gallery of the identical functions offered by jQuery, however this in turn does not work in IE, only in modern browsers like Firefox and Google Chrome.
 
-<br/><br/>
+<br/>
+> How to use
+
+Use date symbol informing the operator, eg $ operator that is used by jQuery <br/>
+`<script data-symbol="$" src="iQuery.js"></script>` <br/>
+The default operator is the $i or iQuery. If you want to use $ as the default in jQuery, do not forget to inform the data-symbol.
+
+<br/>
 > A Brief Look
 
 DOM Traversal and Manipulation <br/>
@@ -21,7 +28,7 @@ Show the #banner-message element that is hidden with display:none in its CSS whe
 `4 | });`
 
 
-<br/><br/>
+<br/>
 > Ajax
 
 Call a local script on the server /api/getWeather with the query parameter zipcode=97201 and replace the element #weather-temp's html with the returned text.
