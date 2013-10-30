@@ -8,7 +8,7 @@
 > Display or hide the matched elements.
 
 ### .each()
-> Iterate over a jQuery object, executing a function for each matched element.
+> Iterate over a object, executing a function for each matched element.
 
 ### .attr()
 > Get the value of an attribute for the first element in the set of matched elements or set one or more attributes for every matched element.
@@ -41,7 +41,7 @@
 > Load data from the server using a HTTP POST request.
 
 ### .get()
-> Retrieve the DOM elements matched by the jQuery object.
+> Retrieve the DOM elements matched by the object.
 
 ### .load()
 > Load data from the server and place the returned HTML into the matched element.
@@ -62,7 +62,7 @@
 > Selects all elements that are the last child of their parent.
 
 ### .length()
-> The number of elements in the jQuery object.
+> The number of elements in the object.
 
 ### .onLine()
 > Checks if windows is with internet access
