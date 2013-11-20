@@ -52,6 +52,27 @@
 ### .scroll()
 > Bind an event handler to the “scroll” JavaScript event, or trigger that event on an element.
 
+### .scrollX()
+> Returns the number of pixels to scroll existing x.
+
+### .scrollY()
+> Returns the number of pixels to scroll existing y.
+
+### .scrollByPages()
+> Scrolls the current document by the specified number of pages.
+
+### .scrollByLines()
+> Scrolls the document by the given number of lines.
+
+### .scrollTo()
+> Scrolls the window to a particular place in the document.
+
+### .scrollBy()
+> Scrolls the document in the window by the given amount.
+
+### .factScrollTopAfter()
+> Checks whether the scroll position are top is greater than the value reported
+
 ### .addClass()
 > Adds the specified class(es) to each of the set of matched elements.
 
