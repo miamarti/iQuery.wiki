@@ -79,6 +79,9 @@
 ### .removeClass()
 > Remove a single class, multiple classes, or all classes from each element in the set of matched elements.
 
+### .toggleClass()
+> Toggle a single class, multiple classes, or all classes from each element in the set of matched elements.
+
 ### .lastChild()
 > Selects all elements that are the last child of their parent.
 
