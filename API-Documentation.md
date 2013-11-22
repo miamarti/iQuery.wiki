@@ -93,3 +93,6 @@
 
 ### .googleChart()
 > Generates graphs google charts
+
+### .desktopDragOut(MIMETYPE, FILENAME)
+> Drag files out onto the desktop `$('.dragout').desktopDragOut('audio/mpeg', 'exemplo.mp3');`
