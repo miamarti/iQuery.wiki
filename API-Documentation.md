@@ -49,6 +49,9 @@
 ### .ajax()
 > Perform an asynchronous HTTP (Ajax) request.
 
+### .onScroll()
+> Performs an action whenever it is made ​​a scroll on the screen.
+
 ### .scroll()
 > Bind an event handler to the “scroll” JavaScript event, or trigger that event on an element.
 
